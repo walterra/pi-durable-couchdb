@@ -2,6 +2,12 @@
 
 Subsequent releases are generated from `.changeset/*.md` using Changesets. The initial release entry is maintained manually until publication.
 
+## 0.0.8
+
+### Patch Changes
+
+- 4d19550: Update Pi Durable and Chord peer pins to 1.8.0. Consumers must install the matching 1.8.0 peers.
+
 ## 0.0.7
 
 ### Patch Changes
