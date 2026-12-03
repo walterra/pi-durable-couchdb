@@ -112,7 +112,7 @@ describe('publication recovery', () => {
     const storage = await CouchDbStorage.open(db);
     const before = db.docs.size;
     await expect(storage.commit([[{ type: 'invalid' } as unknown as StorageWrite]], () => {}, context))
-      .resolves.toMatchObject({ stored: 0, refused: expect.any(Error) });
+      .resolves.toMatchObject({ kind: 'refused', stored: 0, refused: expect.any(Error) });
     expect(db.docs.size).toBe(before);
   });
 });
