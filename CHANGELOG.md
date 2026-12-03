@@ -2,6 +2,12 @@
 
 Subsequent releases are generated from `.changeset/*.md` using Changesets. The initial release entry is maintained manually until publication.
 
+## 0.0.6
+
+### Patch Changes
+
+- 26351e5: Update Pi Durable and Chord peer pins to 1.6.1. Consumers must install the matching 1.6.1 peers. Return Pi Durable 1.6.1's tagged `CommitResult` (`{ kind: "stored" | "refused", ... }`) from `Storage.commit()`; the journal format is unchanged.
+
 ## 0.0.5
 
 ### Patch Changes
