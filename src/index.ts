@@ -151,7 +151,9 @@ export class CouchDbStorage extends MemoryStorage {
     } finally {
       for (const [index, seq] of seqs.entries()) receive(index, seq);
     }
-    return refusal ? { stored: seqs.length, refused: refusal.error } : { stored: seqs.length };
+    return refusal
+      ? { kind: 'refused', stored: seqs.length, refused: refusal.error }
+      : { kind: 'stored', stored: seqs.length };
   }
 
   private async persistCommit(prepared: ReturnType<MemoryStorage['prepareCommit']>): Promise<Seq> {
