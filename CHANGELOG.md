@@ -2,6 +2,12 @@
 
 Subsequent releases are generated from `.changeset/*.md` using Changesets. The initial release entry is maintained manually until publication.
 
+## 0.0.7
+
+### Patch Changes
+
+- c6d6be6: Update Pi Durable and Chord peer pins to 1.7.0. Consumers must install the matching 1.7.0 peers.
+
 ## 0.0.6
 
 ### Patch Changes
