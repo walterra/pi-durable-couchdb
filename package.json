@@ -1,6 +1,6 @@
 {
   "name": "pi-durable-couchdb",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Single-owner CouchDB journal storage for Pi Durable",
   "type": "module",
   "license": "MIT",
